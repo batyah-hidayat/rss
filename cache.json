@@ -64,26 +64,6 @@
           "wordCount": 545,
           "title": "Merge branch 'feat/ise-926' into 'production'",
           "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
-        },
-        {
-          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/ae1f64fa21292ebafd739b9265972e3ac88ea5cf",
-          "author": null,
-          "description": "<div type=\"html\"/>",
-          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/ae1f64fa21292ebafd739b9265972e3ac88ea5cf",
-          "publishedOn": "2026-11-02T02:25:42.000Z",
-          "wordCount": 545,
-          "title": "collect mlp factor and geo for cv recommendations",
-          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
-        },
-        {
-          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/9e89d2d84bbdc2b445711356c3b6c1897d46b632",
-          "author": null,
-          "description": "<div type=\"html\"/>",
-          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/9e89d2d84bbdc2b445711356c3b6c1897d46b632",
-          "publishedOn": "2026-11-02T02:23:05.000Z",
-          "wordCount": 545,
-          "title": "Merge remote-tracking branch 'origin/production' into feat/ise-926",
-          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
         }
       ]
     },

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-11-30T06:37:10.675Z</id>
+    <id>urn:2026-12-01T14:40:45.415Z</id>
     <title>osmos::feed</title>
-    <updated>2026-11-30T06:37:10.675Z</updated>
+    <updated>2026-12-01T14:40:45.415Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -129,26 +129,6 @@ See merge request <a href="/recommendation/service-recommendation/-/merge_reques
         <summary type="html"><![CDATA[Feat/ise 926
 
 See merge request <a href="/recommendation/service-recommendation/-/merge_requests/337" data-reference-type="merge_request" data-original="recommendation/service-recommendation!337" data-link="false" data-link-reference="false" data-project="335" data-merge-request="50676" data-project-path="recommendation/service-recommendation" data-iid="337" data-container="body" data-placement="top" title="Feat/ise 926" class="gfm gfm-merge_request">!337</a>]]></summary>
-        <author>
-            <name>Service Recommendation:production commits</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[collect mlp factor and geo for cv recommendations]]></title>
-        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/ae1f64fa21292ebafd739b9265972e3ac88ea5cf</id>
-        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/ae1f64fa21292ebafd739b9265972e3ac88ea5cf"/>
-        <updated>2026-11-02T02:25:42.000Z</updated>
-        <summary type="html"><![CDATA[<div type="html"/>]]></summary>
-        <author>
-            <name>Service Recommendation:production commits</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Merge remote-tracking branch 'origin/production' into feat/ise-926]]></title>
-        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/9e89d2d84bbdc2b445711356c3b6c1897d46b632</id>
-        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/9e89d2d84bbdc2b445711356c3b6c1897d46b632"/>
-        <updated>2026-11-02T02:23:05.000Z</updated>
-        <summary type="html"><![CDATA[<div type="html"/>]]></summary>
         <author>
             <name>Service Recommendation:production commits</name>
         </author>
