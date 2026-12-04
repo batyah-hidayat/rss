@@ -91,36 +91,6 @@
           "wordCount": 545,
           "title": "Merge branch 'feat/ise-939' into 'production'",
           "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
-        },
-        {
-          "id": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/4f3fe49d767fe1c8d07aa89543e2ee63dd6d31a2",
-          "author": null,
-          "description": "<div type=\"html\"/>",
-          "link": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/4f3fe49d767fe1c8d07aa89543e2ee63dd6d31a2",
-          "publishedOn": "2026-11-04T05:57:21.000Z",
-          "wordCount": 545,
-          "title": "set qc v2 predictior",
-          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
-        },
-        {
-          "id": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/dc65e86baadb8fe2007dcd3d4decf66d6570ea23",
-          "author": null,
-          "description": "<div type=\"html\"/>",
-          "link": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/dc65e86baadb8fe2007dcd3d4decf66d6570ea23",
-          "publishedOn": "2026-11-04T04:02:12.000Z",
-          "wordCount": 545,
-          "title": "fix counter for districts",
-          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
-        },
-        {
-          "id": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/615538d03ccd3df98b72315ed38d34494db855a0",
-          "author": null,
-          "description": "<div type=\"html\"/>",
-          "link": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/615538d03ccd3df98b72315ed38d34494db855a0",
-          "publishedOn": "2026-11-04T02:53:57.000Z",
-          "wordCount": 545,
-          "title": "use new v2 model with geo factors",
-          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
         }
       ]
     }
