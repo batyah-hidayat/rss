@@ -1,10 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-09T10:00:27.195Z</id>
+    <id>urn:2026-12-10T13:20:33.134Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-09T10:00:27.195Z</updated>
+    <updated>2026-12-10T13:20:33.134Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Merge branch 'feat/ise-978' into 'production']]></title>
+        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/ffd4429dbba9d1932bb92fe7367cdae57663fd9b</id>
+        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/ffd4429dbba9d1932bb92fe7367cdae57663fd9b"/>
+        <updated>2026-12-10T07:19:36.000Z</updated>
+        <summary type="html"><![CDATA[add api call to skill match
+
+See merge request <a href="/recommendation/service-recommendation/-/merge_requests/345" data-reference-type="merge_request" data-original="recommendation/service-recommendation!345" data-link="false" data-link-reference="false" data-project="335" data-merge-request="51446" data-project-path="recommendation/service-recommendation" data-iid="345" data-container="body" data-placement="top" title="add api call to skill match" class="gfm gfm-merge_request">!345</a>]]></summary>
+        <author>
+            <name>Service Recommendation:production commits</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[add api call to skill match]]></title>
+        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/52eb51146b207f238e87b22ccc6e6784c93fa2f4</id>
+        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/52eb51146b207f238e87b22ccc6e6784c93fa2f4"/>
+        <updated>2026-12-10T06:40:22.000Z</updated>
+        <summary type="html"><![CDATA[<div type="html"/>]]></summary>
+        <author>
+            <name>Service Recommendation:production commits</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Merge branch 'feat/ise-961' into 'production']]></title>
         <id>https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/fdb2d67f51434d23cd5a16cda8112e17dba126e6</id>
