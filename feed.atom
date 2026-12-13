@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-12T13:54:04.714Z</id>
+    <id>urn:2026-12-13T11:58:19.650Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-12T13:54:04.714Z</updated>
+    <updated>2026-12-13T11:58:19.650Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
     <entry>
@@ -98,16 +98,6 @@ See merge request <a href="/recommendation/service-recommendation/-/merge_reques
         <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/b295d7f517b802f320f825cc0004bdc9cee5c5ca</id>
         <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/b295d7f517b802f320f825cc0004bdc9cee5c5ca"/>
         <updated>2026-11-16T00:56:08.000Z</updated>
-        <summary type="html"><![CDATA[<div type="html"/>]]></summary>
-        <author>
-            <name>Service Recommendation:production commits</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[add 2 days active users]]></title>
-        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/a56e2f51e02cf1b8de89bb9eb2aa75dc3799d4ce</id>
-        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/a56e2f51e02cf1b8de89bb9eb2aa75dc3799d4ce"/>
-        <updated>2026-11-13T06:07:36.000Z</updated>
         <summary type="html"><![CDATA[<div type="html"/>]]></summary>
         <author>
             <name>Service Recommendation:production commits</name>
