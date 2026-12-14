@@ -6,6 +6,56 @@
       "siteUrl": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commits/production",
       "articles": [
         {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/001958c4fa63c519a27e1ed5d31db0bd9a334cb6",
+          "author": null,
+          "description": "add add status totals\n\nSee merge request <a href=\"/recommendation/service-recommendation/-/merge_requests/349\" data-reference-type=\"merge_request\" data-original=\"recommendation/service-recommendation!349\" data-link=\"false\" data-link-reference=\"false\" data-project=\"335\" data-merge-request=\"51495\" data-project-path=\"recommendation/service-recommendation\" data-iid=\"349\" data-container=\"body\" data-placement=\"top\" title=\"add add status totals\" class=\"gfm gfm-merge_request\">!349</a>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/001958c4fa63c519a27e1ed5d31db0bd9a334cb6",
+          "publishedOn": "2026-12-14T06:39:41.000Z",
+          "wordCount": 545,
+          "title": "Merge branch 'feat/ise-979' into 'production'",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/a4694709dddbcd0c63007f3e94a8207917526227",
+          "author": null,
+          "description": "<div type=\"html\"/>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/a4694709dddbcd0c63007f3e94a8207917526227",
+          "publishedOn": "2026-12-14T06:38:48.000Z",
+          "wordCount": 545,
+          "title": "add add status totals",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/2169bc56d111116a54755210ea49470cd1830713",
+          "author": null,
+          "description": "Feat/ise 979\n\nSee merge request <a href=\"/recommendation/service-recommendation/-/merge_requests/348\" data-reference-type=\"merge_request\" data-original=\"recommendation/service-recommendation!348\" data-link=\"false\" data-link-reference=\"false\" data-project=\"335\" data-merge-request=\"51492\" data-project-path=\"recommendation/service-recommendation\" data-iid=\"348\" data-container=\"body\" data-placement=\"top\" title=\"Feat/ise 979\" class=\"gfm gfm-merge_request\">!348</a>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/2169bc56d111116a54755210ea49470cd1830713",
+          "publishedOn": "2026-12-14T06:01:29.000Z",
+          "wordCount": 545,
+          "title": "Merge branch 'feat/ise-979' into 'production'",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/5bd1e52d7b7d95c59e881d9e0e6529a041b24851",
+          "author": null,
+          "description": "<div type=\"html\"/>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/5bd1e52d7b7d95c59e881d9e0e6529a041b24851",
+          "publishedOn": "2026-12-14T05:57:22.000Z",
+          "wordCount": 545,
+          "title": "add add status totals",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/2f5b2882475dff0c246ac73be02d42439932fdcd",
+          "author": null,
+          "description": "<div type=\"html\"/>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/2f5b2882475dff0c246ac73be02d42439932fdcd",
+          "publishedOn": "2026-12-14T05:42:27.000Z",
+          "wordCount": 545,
+          "title": "add cv recommendation embeddings",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
           "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/ffd4429dbba9d1932bb92fe7367cdae57663fd9b",
           "author": null,
           "description": "add api call to skill match\n\nSee merge request <a href=\"/recommendation/service-recommendation/-/merge_requests/345\" data-reference-type=\"merge_request\" data-original=\"recommendation/service-recommendation!345\" data-link=\"false\" data-link-reference=\"false\" data-project=\"335\" data-merge-request=\"51446\" data-project-path=\"recommendation/service-recommendation\" data-iid=\"345\" data-container=\"body\" data-placement=\"top\" title=\"add api call to skill match\" class=\"gfm gfm-merge_request\">!345</a>",
