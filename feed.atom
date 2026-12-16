@@ -1,10 +1,54 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-15T18:38:29.871Z</id>
+    <id>urn:2026-12-16T11:11:33.571Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-15T18:38:29.871Z</updated>
+    <updated>2026-12-16T11:11:33.571Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Merge branch 'feat/ise-981' into 'production']]></title>
+        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/46b22d78d85cdf46712203936bf64f82f6141bf0</id>
+        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/46b22d78d85cdf46712203936bf64f82f6141bf0"/>
+        <updated>2026-12-16T05:20:56.000Z</updated>
+        <summary type="html"><![CDATA[add embeddings for inactive change title to psql
+
+See merge request <a href="/recommendation/service-recommendation/-/merge_requests/355" data-reference-type="merge_request" data-original="recommendation/service-recommendation!355" data-link="false" data-link-reference="false" data-project="335" data-merge-request="51566" data-project-path="recommendation/service-recommendation" data-iid="355" data-container="body" data-placement="top" title="add embeddings for inactive change title to psql" class="gfm gfm-merge_request">!355</a>]]></summary>
+        <author>
+            <name>Service Recommendation:production commits</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[add embeddings for inactive change title to psql]]></title>
+        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/a3b11ed58e4b1c691fb943c734efd9ff88fcbfaf</id>
+        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/a3b11ed58e4b1c691fb943c734efd9ff88fcbfaf"/>
+        <updated>2026-12-16T05:13:02.000Z</updated>
+        <summary type="html"><![CDATA[<div type="html"/>]]></summary>
+        <author>
+            <name>Service Recommendation:production commits</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Merge branch 'feat/ise-981' into 'production']]></title>
+        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/d61849ed46f67a277196490f99f2ab46a491d1ed</id>
+        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/d61849ed46f67a277196490f99f2ab46a491d1ed"/>
+        <updated>2026-12-16T02:56:38.000Z</updated>
+        <summary type="html"><![CDATA[add log factors for nlp and emb
+
+See merge request <a href="/recommendation/service-recommendation/-/merge_requests/354" data-reference-type="merge_request" data-original="recommendation/service-recommendation!354" data-link="false" data-link-reference="false" data-project="335" data-merge-request="51548" data-project-path="recommendation/service-recommendation" data-iid="354" data-container="body" data-placement="top" title="add log factors for nlp and emb" class="gfm gfm-merge_request">!354</a>]]></summary>
+        <author>
+            <name>Service Recommendation:production commits</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[add log factors for nlp and emb]]></title>
+        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/af920c27dc50be4be90ea6ff030ec6cd9c215020</id>
+        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/af920c27dc50be4be90ea6ff030ec6cd9c215020"/>
+        <updated>2026-12-16T02:53:57.000Z</updated>
+        <summary type="html"><![CDATA[<div type="html"/>]]></summary>
+        <author>
+            <name>Service Recommendation:production commits</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Merge branch 'feat/ise-979' into 'production']]></title>
         <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/001958c4fa63c519a27e1ed5d31db0bd9a334cb6</id>
@@ -113,18 +157,6 @@ See merge request <a href="/search-engine/service-search-engine/-/merge_requests
 See merge request <a href="/search-engine/service-search-engine/-/merge_requests/320" data-reference-type="merge_request" data-original="search-engine/service-search-engine!320" data-link="false" data-link-reference="false" data-project="313" data-merge-request="50980" data-project-path="search-engine/service-search-engine" data-iid="320" data-container="body" data-placement="top" title="Feat/ise 939" class="gfm gfm-merge_request">!320</a>]]></summary>
         <author>
             <name>Service Search Engine:production commits</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Merge branch 'feat/ise-956' into 'production']]></title>
-        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/61fc09dfa80d7237b6fe85e892a484336dc5a1f8</id>
-        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/61fc09dfa80d7237b6fe85e892a484336dc5a1f8"/>
-        <updated>2026-11-16T07:26:26.000Z</updated>
-        <summary type="html"><![CDATA[Feat/ise 956
-
-See merge request <a href="/recommendation/service-recommendation/-/merge_requests/342" data-reference-type="merge_request" data-original="recommendation/service-recommendation!342" data-link="false" data-link-reference="false" data-project="335" data-merge-request="50946" data-project-path="recommendation/service-recommendation" data-iid="342" data-container="body" data-placement="top" title="Feat/ise 956" class="gfm gfm-merge_request">!342</a>]]></summary>
-        <author>
-            <name>Service Recommendation:production commits</name>
         </author>
     </entry>
 </feed>
