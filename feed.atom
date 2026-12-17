@@ -1,10 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom">
-    <id>urn:2026-12-16T11:11:33.571Z</id>
+    <id>urn:2026-12-17T04:53:33.904Z</id>
     <title>osmos::feed</title>
-    <updated>2026-12-16T11:11:33.571Z</updated>
+    <updated>2026-12-17T04:53:33.904Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="index.html"/>
+    <entry>
+        <title type="html"><![CDATA[Merge branch 'feat/ise-981' into 'production']]></title>
+        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/fd99a2806327b1b8607b71a9dd3f04827aa15df6</id>
+        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/fd99a2806327b1b8607b71a9dd3f04827aa15df6"/>
+        <updated>2026-12-17T03:20:17.000Z</updated>
+        <summary type="html"><![CDATA[add missing nlp occupation for resume from db
+
+See merge request <a href="/recommendation/service-recommendation/-/merge_requests/356" data-reference-type="merge_request" data-original="recommendation/service-recommendation!356" data-link="false" data-link-reference="false" data-project="335" data-merge-request="51593" data-project-path="recommendation/service-recommendation" data-iid="356" data-container="body" data-placement="top" title="add missing nlp occupation for resume from db" class="gfm gfm-merge_request">!356</a>]]></summary>
+        <author>
+            <name>Service Recommendation:production commits</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[add missing nlp occupation for resume from db]]></title>
+        <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/dce88e3e974c4a4d138f6e9d82abd6879fc24d45</id>
+        <link href="https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/dce88e3e974c4a4d138f6e9d82abd6879fc24d45"/>
+        <updated>2026-12-17T03:17:46.000Z</updated>
+        <summary type="html"><![CDATA[<div type="html"/>]]></summary>
+        <author>
+            <name>Service Recommendation:production commits</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Merge branch 'feat/ise-981' into 'production']]></title>
         <id>https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/46b22d78d85cdf46712203936bf64f82f6141bf0</id>

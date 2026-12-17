@@ -6,6 +6,26 @@
       "siteUrl": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commits/production",
       "articles": [
         {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/fd99a2806327b1b8607b71a9dd3f04827aa15df6",
+          "author": null,
+          "description": "add missing nlp occupation for resume from db\n\nSee merge request <a href=\"/recommendation/service-recommendation/-/merge_requests/356\" data-reference-type=\"merge_request\" data-original=\"recommendation/service-recommendation!356\" data-link=\"false\" data-link-reference=\"false\" data-project=\"335\" data-merge-request=\"51593\" data-project-path=\"recommendation/service-recommendation\" data-iid=\"356\" data-container=\"body\" data-placement=\"top\" title=\"add missing nlp occupation for resume from db\" class=\"gfm gfm-merge_request\">!356</a>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/fd99a2806327b1b8607b71a9dd3f04827aa15df6",
+          "publishedOn": "2026-12-17T03:20:17.000Z",
+          "wordCount": 545,
+          "title": "Merge branch 'feat/ise-981' into 'production'",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/dce88e3e974c4a4d138f6e9d82abd6879fc24d45",
+          "author": null,
+          "description": "<div type=\"html\"/>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/dce88e3e974c4a4d138f6e9d82abd6879fc24d45",
+          "publishedOn": "2026-12-17T03:17:46.000Z",
+          "wordCount": 545,
+          "title": "add missing nlp occupation for resume from db",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
           "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/46b22d78d85cdf46712203936bf64f82f6141bf0",
           "author": null,
           "description": "add embeddings for inactive change title to psql\n\nSee merge request <a href=\"/recommendation/service-recommendation/-/merge_requests/355\" data-reference-type=\"merge_request\" data-original=\"recommendation/service-recommendation!355\" data-link=\"false\" data-link-reference=\"false\" data-project=\"335\" data-merge-request=\"51566\" data-project-path=\"recommendation/service-recommendation\" data-iid=\"355\" data-container=\"body\" data-placement=\"top\" title=\"add embeddings for inactive change title to psql\" class=\"gfm gfm-merge_request\">!355</a>",
