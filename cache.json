@@ -6,6 +6,36 @@
       "siteUrl": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commits/production",
       "articles": [
         {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/dec36299545cc7f92cc2c21710dc63fc08cda023",
+          "author": null,
+          "description": "Feat/ise 981\n\nSee merge request <a href=\"/recommendation/service-recommendation/-/merge_requests/358\" data-reference-type=\"merge_request\" data-original=\"recommendation/service-recommendation!358\" data-link=\"false\" data-link-reference=\"false\" data-project=\"335\" data-merge-request=\"51599\" data-project-path=\"recommendation/service-recommendation\" data-iid=\"358\" data-container=\"body\" data-placement=\"top\" title=\"Feat/ise 981\" class=\"gfm gfm-merge_request\">!358</a>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/dec36299545cc7f92cc2c21710dc63fc08cda023",
+          "publishedOn": "2026-12-17T05:45:05.000Z",
+          "wordCount": 545,
+          "title": "Merge branch 'feat/ise-981' into 'production'",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/a2f0f270c3eab3d4d2e06f17788e5f32bf9440df",
+          "author": null,
+          "description": "<div type=\"html\"/>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/a2f0f270c3eab3d4d2e06f17788e5f32bf9440df",
+          "publishedOn": "2026-12-17T05:42:00.000Z",
+          "wordCount": 545,
+          "title": "disable logging in case of cron request add log for batch request",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
+          "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/0b3406073c2b4c073da3a23b9abdc7a3035fee06",
+          "author": null,
+          "description": "<div type=\"html\"/>",
+          "link": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/0b3406073c2b4c073da3a23b9abdc7a3035fee06",
+          "publishedOn": "2026-12-17T04:24:59.000Z",
+          "wordCount": 545,
+          "title": "disable logging in case of cron request",
+          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
+        },
+        {
           "id": "https://gitlab.sieuviet.services/recommendation/service-recommendation/-/commit/fd99a2806327b1b8607b71a9dd3f04827aa15df6",
           "author": null,
           "description": "add missing nlp occupation for resume from db\n\nSee merge request <a href=\"/recommendation/service-recommendation/-/merge_requests/356\" data-reference-type=\"merge_request\" data-original=\"recommendation/service-recommendation!356\" data-link=\"false\" data-link-reference=\"false\" data-project=\"335\" data-merge-request=\"51593\" data-project-path=\"recommendation/service-recommendation\" data-iid=\"356\" data-container=\"body\" data-placement=\"top\" title=\"add missing nlp occupation for resume from db\" class=\"gfm gfm-merge_request\">!356</a>",
@@ -150,26 +180,6 @@
           "publishedOn": "2026-11-20T02:51:56.000Z",
           "wordCount": 545,
           "title": "Merge branch 'feat/ise-961' into 'production'",
-          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
-        },
-        {
-          "id": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/4ad777e14cdcc36012eee66214b3c4f24d79ea16",
-          "author": null,
-          "description": "<div type=\"html\"/>",
-          "link": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/4ad777e14cdcc36012eee66214b3c4f24d79ea16",
-          "publishedOn": "2026-11-18T10:13:22.000Z",
-          "wordCount": 545,
-          "title": "fix location districts count for v1",
-          "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
-        },
-        {
-          "id": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/599c149ace29c545f6f98f5d37ec10e54f43ed6e",
-          "author": null,
-          "description": "Feat/ise 939\n\nSee merge request <a href=\"/search-engine/service-search-engine/-/merge_requests/320\" data-reference-type=\"merge_request\" data-original=\"search-engine/service-search-engine!320\" data-link=\"false\" data-link-reference=\"false\" data-project=\"313\" data-merge-request=\"50980\" data-project-path=\"search-engine/service-search-engine\" data-iid=\"320\" data-container=\"body\" data-placement=\"top\" title=\"Feat/ise 939\" class=\"gfm gfm-merge_request\">!320</a>",
-          "link": "https://gitlab.sieuviet.services/search-engine/service-search-engine/-/commit/599c149ace29c545f6f98f5d37ec10e54f43ed6e",
-          "publishedOn": "2026-11-18T06:29:45.000Z",
-          "wordCount": 545,
-          "title": "Merge branch 'feat/ise-939' into 'production'",
           "imageUrl": "https://gitlab.sieuviet.services/assets/twitter_card-570ddb06edf56a2312253c5872489847a0f385112ddbcd71ccfa1570febab5d2.jpg"
         }
       ]
